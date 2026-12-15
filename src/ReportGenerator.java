@@ -28,6 +28,7 @@ public class ReportGenerator {
      * word along with its rank and number of occurrences.
      * @param analyzer the text analyzer containing the results
      */
+
     public void displayFrequencyRanking(TextAnalyzer analyzer) {
         System.out.println("\n========== FREQUENCY RANKING ==========");
         // Get the list of words sorted by frequency.
@@ -46,4 +47,30 @@ public class ReportGenerator {
         }
         System.out.println("=======================================");
     }
+
+    /**
+     * Displays all unique words in alphabetical order.
+     * Gets the alphabetically sorted word list from the
+     * TextAnalyzer and prints each word with its frequency.
+     *
+     * @param analyzer the text analyzer containing the results
+     */
+    public void displayAlphabeticalWords(TextAnalyzer analyzer) {
+
+        System.out.println("\n========== ALPHABETICAL LIST ==========");
+        // Get the list of words in alphabetical order.
+        ArrayList<Node> words = analyzer.getWordsAlphabetically();
+
+        // Display the column headings.
+        System.out.printf("%-25s %s%n", "Word", "Frequency");
+
+        // Loop through the list and display each word and its frequency.
+        for (Node node : words) {
+            System.out.printf("%-25s %d%n",
+                    node.getWord(), node.getFrequency());
+        }
+        System.out.println("=======================================");
+    }
+
+
 }
