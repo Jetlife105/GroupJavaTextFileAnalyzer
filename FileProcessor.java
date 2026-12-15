@@ -33,7 +33,7 @@ import java.util.Locale;
 public class FileProcessor {
 
     /**
-     * Reads a text file and returns an array of processed words.
+     * Description: Reads a text file and returns an array of processed words.
      *
      * @param filePath the path to the text file
      * @return an array of processed words
