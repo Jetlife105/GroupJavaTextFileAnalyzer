@@ -1,4 +1,26 @@
+/*
+I certify that the Java code I am submitting is all my own work.
+None of the code is copied from any source or any person.
+I did not use AI to generate the code for my program.
+Signed: Patric Oyegade
+Date: 12/15/2026
+*/
 
+/*
+Author: Patric Oyegade
+Date: 12/15/2026
+Class: Data Structures and Algorithms
+Assignment: Group Final Project
+File Name: FileProcessor.java
+
+Description:
+This class is responsible for reading and processing text files.
+It converts text to lowercase, removes punctuation, handles empty
+files, and returns an array of normalized words for analysis.
+
+References:
+https://learn.zybooks.com/zybook/CSPCSS405DuerreFall2026/chapter/11/section/1
+*/
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Paths;
