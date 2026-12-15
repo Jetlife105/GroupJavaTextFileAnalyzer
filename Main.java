@@ -1,4 +1,26 @@
+/*
+I certify that the Java code I am submitting is all my own work.
+None of the code is copied from any source or any person.
+I did not use AI to generate the code for my program.
+Signed: Patric Oyegade
+Date: 12/15/2026
+*/
 
+/*
+Author: Patric Oyegade
+Date: 12/15/2026
+Class: Data Structures and Algorithms
+Assignment: Final Project
+File Name: main.java
+
+Description:
+This program uses a linked list to create and manage a music playlist.
+It allows users to add, remove, search for, and display songs while
+demonstrating linked list operations and node traversal.
+
+References:
+https://learn.zybooks.com/zybook/CSPCSS405DuerreFall2026/chapter/11/section/1
+*/
 import java.util.Scanner;
 import java.io.IOException;
 import java.nio.file.InvalidPathException;
