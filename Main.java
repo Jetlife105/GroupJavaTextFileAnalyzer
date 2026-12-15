@@ -66,53 +66,26 @@ public class Main {
             String choice = scanner.nextLine().trim();
 
             switch (choice) {
-
-                case "1":
                     
-                    // Display total and unique word counts
-                    System.out.println("Total words: "
-                            + analyzer.getTotalWordCount());
-                    System.out.println("Unique words: "
-                            + analyzer.getUniqueWordCount());
-                    break;
+                
+                case "1":
+                    report.displayStatistics(analyzer);
+                     break;
 
                 case "2":
-
-                    // Display words ordered by frequency
-                    System.out.println("\nWord Frequency Ranking:");
-
-                    for (Node node : analyzer.getWordsByFrequency()) {
-                        System.out.println(node.getWord() + ": "
-                                + node.getFrequency());
-                    }
+                    report.displayFrequencyRanking(analyzer);
                     break;
 
                 case "3":
-
-                    // Display words in alphabetical order
-                    System.out.println("\nAlphabetical Word List:");
-
-                    for (Node node : analyzer.getWordsAlphabetically()) {
-                        System.out.println(node.getWord() + ": "
-                                + node.getFrequency());
-                    }
+                    report.displayAlphabeticalWords(analyzer);
                     break;
 
                 case "4":
-
-                    // Look for a specific word
                     System.out.print("Enter a word to search: ");
                     String word = scanner.nextLine().trim();
-
-                    int frequency = analyzer.searchWord(word);
-
-                    if (frequency == 0) {
-                        System.out.println("Word not found.");
-                    } else {
-                        System.out.println(word + " appears "
-                                + frequency + " time(s).");
-                    }
+                    report.displaySearchResult(analyzer, word);
                     break;
+
 
                 case "5":
                     
