@@ -21,6 +21,7 @@ public class Main {
         // Create application objects
         FileProcessor processor = new FileProcessor();
         TextAnalyzer analyzer = new TextAnalyzer();
+        ReportGenerator report = new ReportGenerator();
 
         // Program title
         System.out.println("==============================");
