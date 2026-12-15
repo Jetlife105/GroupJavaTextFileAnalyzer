@@ -27,15 +27,19 @@ public class Main {
         System.out.println("    JAVA TEXT FILE ANALYZER");
         System.out.println("==============================");
 
+        // Run prompt until a valid file is entered 
         while (true) {
             
-            // Asking for file path
+            // Asking for file path 
             System.out.print("\nEnter the text file path: ");
             String filePath = scanner.nextLine().trim();
 
             try {
-                String[] words = processor.processFile(filePath);
 
+                // Read and normalize file contents
+                String[] words = processor.processFile(filePath);
+                
+                // Check if file contains words
                 if (words.length == 0) {
                     System.out.println("Error: The file has no words.");
                     continue;
