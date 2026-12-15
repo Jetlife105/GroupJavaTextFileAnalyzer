@@ -10,21 +10,26 @@ import java.nio.file.InvalidPathException;
 public class Main {
 
     /**
-     * Starts the Java Text File Analyzer application.
+     * Description: Starts the Java Text File Analyzer application.
      *
      * @param args command-line arguments
      */
     public static void main(String[] args) {
-
+        // Read user input
         Scanner scanner = new Scanner(System.in);
+
+        // Create application objects
         FileProcessor processor = new FileProcessor();
         TextAnalyzer analyzer = new TextAnalyzer();
 
+        // Program title
         System.out.println("==============================");
         System.out.println("    JAVA TEXT FILE ANALYZER");
         System.out.println("==============================");
 
         while (true) {
+            
+            // Asking for file path
             System.out.print("\nEnter the text file path: ");
             String filePath = scanner.nextLine().trim();
 
