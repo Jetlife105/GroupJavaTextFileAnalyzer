@@ -26,6 +26,7 @@ public class ReportGenerator {
      * Displays all words ranked by how often they appear.
      * Gets the list of words sorted by frequency and prints each
      * word along with its rank and number of occurrences.
+     *
      * @param analyzer the text analyzer containing the results
      */
 
@@ -72,5 +73,31 @@ public class ReportGenerator {
         System.out.println("=======================================");
     }
 
+    /**
+     * Searches for a specific word and displays its results.
+     * Gets the word's frequency from the TextAnalyzer.
+     * If the word does not exist, it displays a not found message.
+     *
+     * @param analyzer the text analyzer containing the results
+     * @param word     the word to search for
+     */
+    public void displaySearchResult(TextAnalyzer analyzer, String word) {
 
+        // Get the frequency of the word from the TextAnalyzer.
+        int frequency = analyzer.searchWord(word);
+
+        System.out.println("\n========== SEARCH RESULTS ==========");
+
+        // Check if word exists in the text file.
+        if (frequency == 0) {
+            System.out.println("Word not found: " + word);
+        } else {
+            // Display the word and its frequency.
+            System.out.println("Word: " + word);
+            System.out.println("Frequency: " + frequency);
+        }
+
+        System.out.println("====================================");
+    }
 }
+
