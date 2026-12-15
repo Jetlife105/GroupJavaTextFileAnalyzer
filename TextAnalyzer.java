@@ -1,4 +1,15 @@
-
+/*
+ * I certify that the Java code I am submitting is all my own work.
+* None of the code is copied from any source or any person.
+* I did not use AI to generate the code for my program.
+* Signed: Trevis Tonan
+* Date: 12/12/2026
+ *
+ * Author: Trevis Tonan
+ * Course: CSS405 - Data Structures and Algorithms
+ * Group project 
+ * Date: December 12, 2026
+ */
 
 import java.util.ArrayList;
 import java.util.Locale;
