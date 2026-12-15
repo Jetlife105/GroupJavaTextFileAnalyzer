@@ -1,3 +1,15 @@
+/*
+ * I certify that the Java code I am submitting is all my own work.
+* None of the code is copied from any source or any person.
+* I did not use AI to generate the code for my program.
+* Signed: Trevis Tonan
+* Date: 12/12/2026
+ *
+ * Author: Trevis Tonan
+ * Course: CSS405 - Data Structures and Algorithms
+ * Group project 
+ * Date: December 12, 2026
+ */
 
 import java.util.ArrayList;
 
@@ -226,3 +238,23 @@ public class AVLTree {
                 + countNodes(node.right);
     }
 }
+
+/*
+ * References:
+ *
+ * GeeksforGeeks. (n.d.). AVL tree program in Java.
+ * https://www.geeksforgeeks.org/java/avl-tree-program-in-java/
+ *
+ * GeeksforGeeks. (n.d.). Deletion in an AVL tree.
+ * https://www.geeksforgeeks.org/dsa/deletion-in-an-avl-tree/
+ *
+ * Sedgewick, R., & Wayne, K. (n.d.).
+ * Java algorithms and clients.
+ * https://algs4.cs.princeton.edu/code/
+ *
+ * zyBooks. (n.d.). Data Structures and Algorithms.
+ * https://www.zybooks.com/
+ *
+ * Course notes: the notes from class
+ */
+
