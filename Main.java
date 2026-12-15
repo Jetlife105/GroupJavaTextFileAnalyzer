@@ -44,26 +44,31 @@ public class Main {
                     System.out.println("Error: The file has no words.");
                     continue;
                 }
-
+                
+                // Analyze all words from the file
                 analyzer.analyze(words);
                 System.out.println("File processed successfully!");
                 break;
-
+            // Handle invalid file paths and read errors 
             } catch (IOException | InvalidPathException e) {
                 System.out.println("Error: Unable to read the file.");
                 System.out.println("Please enter a valid file path.");
             }
         }
-
+        // Controls the menu loop
         boolean running = true;
 
         while (running) {
+
+            // Display available options in Menu
             displayMenu();
             String choice = scanner.nextLine().trim();
 
             switch (choice) {
 
                 case "1":
+                    
+                    // Display total and unique word counts
                     System.out.println("Total words: "
                             + analyzer.getTotalWordCount());
                     System.out.println("Unique words: "
@@ -71,6 +76,8 @@ public class Main {
                     break;
 
                 case "2":
+
+                    // Display words ordered by frequency
                     System.out.println("\nWord Frequency Ranking:");
 
                     for (Node node : analyzer.getWordsByFrequency()) {
@@ -80,6 +87,8 @@ public class Main {
                     break;
 
                 case "3":
+
+                    // Display words in alphabetical order
                     System.out.println("\nAlphabetical Word List:");
 
                     for (Node node : analyzer.getWordsAlphabetically()) {
@@ -89,6 +98,8 @@ public class Main {
                     break;
 
                 case "4":
+
+                    // Look for a specific word
                     System.out.print("Enter a word to search: ");
                     String word = scanner.nextLine().trim();
 
@@ -103,11 +114,14 @@ public class Main {
                     break;
 
                 case "5":
+                    
+                    // Exit the program
                     running = false;
                     System.out.println("Thank you for using the analyzer!");
                     break;
 
                 default:
+                    // Display incorrect option choice
                     System.out.println("Invalid option. Try again.");
             }
         }
@@ -116,7 +130,9 @@ public class Main {
     }
 
     /**
-     * Displays the available menu options.
+     * Description: Displays the available menu options.
+     * Allows the user to select different types analysis and 
+     * and search function within the application
      */
     private static void displayMenu() {
         System.out.println("\n========== MAIN MENU ==========");
