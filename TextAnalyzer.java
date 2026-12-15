@@ -1,4 +1,5 @@
 
+
 import java.util.ArrayList;
 import java.util.Locale;
 
@@ -107,3 +108,23 @@ public class TextAnalyzer {
         return words;
     }
 }
+
+
+/*
+ * References:
+ *
+ * GeeksforGeeks. (n.d.). AVL tree program in Java.
+ * https://www.geeksforgeeks.org/java/avl-tree-program-in-java/
+ *
+ * GeeksforGeeks. (n.d.). Deletion in an AVL tree.
+ * https://www.geeksforgeeks.org/dsa/deletion-in-an-avl-tree/
+ *
+ * Sedgewick, R., & Wayne, K. (n.d.).
+ * Java algorithms and clients.
+ * https://algs4.cs.princeton.edu/code/
+ *
+ * zyBooks. (n.d.). Data Structures and Algorithms.
+ * https://www.zybooks.com/
+ *
+ * Course notes: the notes from class
+ */
